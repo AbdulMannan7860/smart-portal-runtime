@@ -1705,6 +1705,12 @@
       "namedRegex": "^/api/teacher/verify\\-registration\\-token(?:/)?$"
     },
     {
+      "page": "/api/teacher-course-completion",
+      "regex": "^/api/teacher\\-course\\-completion(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/teacher\\-course\\-completion(?:/)?$"
+    },
+    {
       "page": "/api/teacher-course-visibility",
       "regex": "^/api/teacher\\-course\\-visibility(?:/)?$",
       "routeKeys": {},

@@ -1,5 +1,5 @@
 var R=require("../../../../../chunks/[turbopack]_runtime.js")("server/app/api/admit-cards/attendance-sheet/photo/route.js")
-R.c("server/chunks/[root-of-the-server]__0r1s5_k._.js")
+R.c("server/chunks/[root-of-the-server]__1ax2suw._.js")
 R.c("server/chunks/node_modules_1jhqtcu._.js")
 R.c("server/chunks/node_modules_@opentelemetry_api_build_esm_index_1jp9ij0.js")
 R.c("server/chunks/node_modules_next_08s853w._.js")

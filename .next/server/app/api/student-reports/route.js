@@ -5,7 +5,7 @@ R.c("server/chunks/node_modules_@opentelemetry_api_build_esm_index_1jp9ij0.js")
 R.c("server/chunks/[root-of-the-server]__1y_g68p._.js")
 R.c("server/chunks/node_modules_next_08s853w._.js")
 R.c("server/chunks/_1rfsoxw._.js")
-R.c("server/chunks/[root-of-the-server]__1rg6x56._.js")
+R.c("server/chunks/[root-of-the-server]__1d-q918._.js")
 R.c("server/chunks/_next-internal_server_app_api_student-reports_route_actions_0th_5u1.js")
 R.m(470438)
 module.exports=R.m(470438).exports

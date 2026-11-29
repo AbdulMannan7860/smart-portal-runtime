@@ -1,6 +1,6 @@
 var R=require("../../../../chunks/[turbopack]_runtime.js")("server/app/api/auth/student-schedule/route.js")
-R.c("server/chunks/[root-of-the-server]__0nd17vz._.js")
-R.c("server/chunks/_14wndfw._.js")
+R.c("server/chunks/[root-of-the-server]__0spffd4._.js")
+R.c("server/chunks/_1rqq_e-._.js")
 R.c("server/chunks/node_modules_@opentelemetry_api_build_esm_index_1jp9ij0.js")
 R.c("server/chunks/node_modules_1jhqtcu._.js")
 R.c("server/chunks/[root-of-the-server]__1y_g68p._.js")

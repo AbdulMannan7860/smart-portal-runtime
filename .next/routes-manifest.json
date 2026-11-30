@@ -1177,6 +1177,12 @@
       "namedRegex": "^/api/health/ready(?:/)?$"
     },
     {
+      "page": "/api/it/exam-permissions",
+      "regex": "^/api/it/exam\\-permissions(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/it/exam\\-permissions(?:/)?$"
+    },
+    {
       "page": "/api/it/operations",
       "regex": "^/api/it/operations(?:/)?$",
       "routeKeys": {},
@@ -1919,6 +1925,12 @@
       "regex": "^/icon\\.png(?:/)?$",
       "routeKeys": {},
       "namedRegex": "^/icon\\.png(?:/)?$"
+    },
+    {
+      "page": "/it/exam-permissions",
+      "regex": "^/it/exam\\-permissions(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/it/exam\\-permissions(?:/)?$"
     },
     {
       "page": "/it/leave-requests",

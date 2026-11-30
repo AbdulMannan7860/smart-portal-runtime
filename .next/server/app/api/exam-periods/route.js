@@ -1,7 +1,7 @@
 var R=require("../../../chunks/[turbopack]_runtime.js")("server/app/api/exam-periods/route.js")
 R.c("server/chunks/node_modules_next_dist_esm_build_templates_app-route_1wn26gf.js")
 R.c("server/chunks/_1rfsoxw._.js")
-R.c("server/chunks/[root-of-the-server]__0diqsmw._.js")
+R.c("server/chunks/[root-of-the-server]__1o549c7._.js")
 R.c("server/chunks/node_modules_1jhqtcu._.js")
 R.c("server/chunks/[root-of-the-server]__1y_g68p._.js")
 R.c("server/chunks/node_modules_next_08s853w._.js")

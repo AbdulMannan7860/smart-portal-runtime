@@ -34,6 +34,7 @@
   "/admin/employee-leaves/page": "/admin/employee-leaves",
   "/admin/exam-day-schedule/page": "/admin/exam-day-schedule",
   "/admin/exam-periods/page": "/admin/exam-periods",
+  "/admin/exam-permissions/page": "/admin/exam-permissions",
   "/admin/examination-papers/page": "/admin/examination-papers",
   "/admin/examination-queries/page": "/admin/examination-queries",
   "/admin/examination-retake-reports/page": "/admin/examination-retake-reports",

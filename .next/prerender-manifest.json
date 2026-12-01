@@ -794,6 +794,30 @@
         "x-next-revalidate-tag-token"
       ]
     },
+    "/admin/exam-permissions": {
+      "experimentalBypassFor": [
+        {
+          "type": "header",
+          "key": "next-action"
+        },
+        {
+          "type": "header",
+          "key": "content-type",
+          "value": "multipart/form-data;.*"
+        }
+      ],
+      "initialRevalidateSeconds": false,
+      "srcRoute": "/admin/exam-permissions",
+      "dataRoute": "/admin/exam-permissions.rsc",
+      "allowHeader": [
+        "host",
+        "x-matched-path",
+        "x-prerender-revalidate",
+        "x-prerender-revalidate-if-generated",
+        "x-next-revalidated-tags",
+        "x-next-revalidate-tag-token"
+      ]
+    },
     "/admin/examination-papers": {
       "experimentalBypassFor": [
         {
@@ -4404,8 +4428,8 @@
   "dynamicRoutes": {},
   "notFoundRoutes": [],
   "preview": {
-    "previewModeId": "00c1a973d1264c4aabd59829614ab3d3",
-    "previewModeSigningKey": "8da6770e93d1e48b63e97757ba6b44262ee0a651ac422c30fa2d78ae18b3e56e",
-    "previewModeEncryptionKey": "aa54c56fe61f54a6a31ec06de1dac320fe1a1636abd16b726c31eeef48242f9c"
+    "previewModeId": "dfbb772e9685b8c007cd7bc37b6090a4",
+    "previewModeSigningKey": "91a94f0a9d8f23d59549869c5545e4642ad771ef713b01cc15572b20981087d5",
+    "previewModeEncryptionKey": "6f1d1d237627ea718c93ea6e915314acda8dfba5aaddc1ce8923931ce152e9fa"
   }
 }

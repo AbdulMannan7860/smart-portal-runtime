@@ -367,6 +367,12 @@
       "namedRegex": "^/admin/exam\\-periods(?:/)?$"
     },
     {
+      "page": "/admin/exam-permissions",
+      "regex": "^/admin/exam\\-permissions(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/admin/exam\\-permissions(?:/)?$"
+    },
+    {
       "page": "/admin/examination-papers",
       "regex": "^/admin/examination\\-papers(?:/)?$",
       "routeKeys": {},

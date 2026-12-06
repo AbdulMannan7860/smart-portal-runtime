@@ -1,1 +1,1 @@
-{"timestamp":"2026-12-06T10:22:06.003Z","level":"info","event":"server.started","pid":4233,"uptimeSeconds":1,"hostname":"0.0.0.0","port":3187,"maximumActiveApiRequests":24,"realtimeTransport":"short-poll"}
+{"timestamp":"2026-12-06T10:28:46.887Z","level":"info","event":"server.started","pid":4033,"uptimeSeconds":2,"hostname":"0.0.0.0","port":3187,"maximumActiveApiRequests":24,"realtimeTransport":"short-poll"}

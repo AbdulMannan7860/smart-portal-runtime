@@ -3,6 +3,7 @@
   "functions": {
     "/api/course-allocation-review": {
       "maxDuration": 120
-    }
+    },
+    "/api/curriculum-themes/excel": {}
   }
 }

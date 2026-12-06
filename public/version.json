@@ -1,7 +1,7 @@
 {
-  "version": "0.1.0-staging.178",
+  "version": "0.1.0-staging.180",
   "tag": "staging",
-  "commit": "4c1571139b5dcb33bd4411e812fc85bbb5fdb593",
-  "deployedAt": "2026-12-01T21:59:31Z",
+  "commit": "95f4c8a59583d079386b04c22982dcb7f3fdbcad",
+  "deployedAt": "2026-12-06T09:17:37Z",
   "environment": "staging"
 }

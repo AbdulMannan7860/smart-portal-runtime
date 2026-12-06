@@ -1,0 +1,13 @@
+var R=require("../../../../chunks/[turbopack]_runtime.js")("server/app/api/curriculum-themes/excel/route.js")
+R.c("server/chunks/src_app_lib_04od801._.js")
+R.c("server/chunks/[root-of-the-server]__1fs96hh._.js")
+R.c("server/chunks/node_modules_1jhqtcu._.js")
+R.c("server/chunks/node_modules_@opentelemetry_api_build_esm_index_1jp9ij0.js")
+R.c("server/chunks/[root-of-the-server]__0w4j-19._.js")
+R.c("server/chunks/[root-of-the-server]__1y_g68p._.js")
+R.c("server/chunks/[root-of-the-server]__1tyqy8c._.js")
+R.c("server/chunks/node_modules_next_05zc8vy._.js")
+R.c("server/chunks/_1rfsoxw._.js")
+R.c("server/chunks/_next-internal_server_app_api_curriculum-themes_excel_route_actions_1x4vpyl.js")
+R.m(990395)
+module.exports=R.m(990395).exports

@@ -160,6 +160,7 @@
   "/api/course/get-course/route": "app/api/course/get-course/route.js",
   "/api/course/update-course/route": "app/api/course/update-course/route.js",
   "/api/curriculum-departments/route": "app/api/curriculum-departments/route.js",
+  "/api/curriculum-themes/excel/route": "app/api/curriculum-themes/excel/route.js",
   "/api/curriculum-themes/route": "app/api/curriculum-themes/route.js",
   "/api/dean/dashboard/route": "app/api/dean/dashboard/route.js",
   "/api/device-tokens/register/route": "app/api/device-tokens/register/route.js",

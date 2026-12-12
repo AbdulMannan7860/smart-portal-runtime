@@ -319,6 +319,12 @@
       "namedRegex": "^/admin/completed\\-courses(?:/)?$"
     },
     {
+      "page": "/admin/course-academic-records",
+      "regex": "^/admin/course\\-academic\\-records(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/admin/course\\-academic\\-records(?:/)?$"
+    },
+    {
       "page": "/admin/course-allocation-review",
       "regex": "^/admin/course\\-allocation\\-review(?:/)?$",
       "routeKeys": {},
@@ -1717,6 +1723,12 @@
       "namedRegex": "^/apple\\-icon\\.png(?:/)?$"
     },
     {
+      "page": "/dean/course-academic-records",
+      "regex": "^/dean/course\\-academic\\-records(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dean/course\\-academic\\-records(?:/)?$"
+    },
+    {
       "page": "/dean/dashboard",
       "regex": "^/dean/dashboard(?:/)?$",
       "routeKeys": {},
@@ -1975,6 +1987,12 @@
       "namedRegex": "^/management/admission\\-queries(?:/)?$"
     },
     {
+      "page": "/management/course-academic-records",
+      "regex": "^/management/course\\-academic\\-records(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/management/course\\-academic\\-records(?:/)?$"
+    },
+    {
       "page": "/management/course-management",
       "regex": "^/management/course\\-management(?:/)?$",
       "routeKeys": {},
@@ -2075,6 +2093,12 @@
       "regex": "^/privacy\\-policy(?:/)?$",
       "routeKeys": {},
       "namedRegex": "^/privacy\\-policy(?:/)?$"
+    },
+    {
+      "page": "/qec/course-academic-records",
+      "regex": "^/qec/course\\-academic\\-records(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/qec/course\\-academic\\-records(?:/)?$"
     },
     {
       "page": "/qec/folders",
@@ -2261,6 +2285,12 @@
       "regex": "^/teacher/class\\-cancellations(?:/)?$",
       "routeKeys": {},
       "namedRegex": "^/teacher/class\\-cancellations(?:/)?$"
+    },
+    {
+      "page": "/teacher/course-academic-records",
+      "regex": "^/teacher/course\\-academic\\-records(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/teacher/course\\-academic\\-records(?:/)?$"
     },
     {
       "page": "/teacher/course-planner",

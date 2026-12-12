@@ -1,0 +1,16 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/teacher/layout,_N_T_/teacher/course-academic-records/layout,_N_T_/teacher/course-academic-records/page,_N_T_/teacher/course-academic-records"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/teacher/course-academic-records/__PAGE__",
+    "/teacher/course-academic-records",
+    "/teacher",
+    "/_index",
+    "/_head"
+  ]
+}

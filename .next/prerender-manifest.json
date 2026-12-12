@@ -602,6 +602,30 @@
         "x-next-revalidate-tag-token"
       ]
     },
+    "/admin/course-academic-records": {
+      "experimentalBypassFor": [
+        {
+          "type": "header",
+          "key": "next-action"
+        },
+        {
+          "type": "header",
+          "key": "content-type",
+          "value": "multipart/form-data;.*"
+        }
+      ],
+      "initialRevalidateSeconds": false,
+      "srcRoute": "/admin/course-academic-records",
+      "dataRoute": "/admin/course-academic-records.rsc",
+      "allowHeader": [
+        "host",
+        "x-matched-path",
+        "x-prerender-revalidate",
+        "x-prerender-revalidate-if-generated",
+        "x-next-revalidated-tags",
+        "x-next-revalidate-tag-token"
+      ]
+    },
     "/admin/course-allocation-review": {
       "experimentalBypassFor": [
         {
@@ -1783,6 +1807,30 @@
         "x-next-revalidate-tag-token"
       ]
     },
+    "/dean/course-academic-records": {
+      "experimentalBypassFor": [
+        {
+          "type": "header",
+          "key": "next-action"
+        },
+        {
+          "type": "header",
+          "key": "content-type",
+          "value": "multipart/form-data;.*"
+        }
+      ],
+      "initialRevalidateSeconds": false,
+      "srcRoute": "/dean/course-academic-records",
+      "dataRoute": "/dean/course-academic-records.rsc",
+      "allowHeader": [
+        "host",
+        "x-matched-path",
+        "x-prerender-revalidate",
+        "x-prerender-revalidate-if-generated",
+        "x-next-revalidated-tags",
+        "x-next-revalidate-tag-token"
+      ]
+    },
     "/dean/dashboard": {
       "experimentalBypassFor": [
         {
@@ -2825,6 +2873,30 @@
         "x-next-revalidate-tag-token"
       ]
     },
+    "/management/course-academic-records": {
+      "experimentalBypassFor": [
+        {
+          "type": "header",
+          "key": "next-action"
+        },
+        {
+          "type": "header",
+          "key": "content-type",
+          "value": "multipart/form-data;.*"
+        }
+      ],
+      "initialRevalidateSeconds": false,
+      "srcRoute": "/management/course-academic-records",
+      "dataRoute": "/management/course-academic-records.rsc",
+      "allowHeader": [
+        "host",
+        "x-matched-path",
+        "x-prerender-revalidate",
+        "x-prerender-revalidate-if-generated",
+        "x-next-revalidated-tags",
+        "x-next-revalidate-tag-token"
+      ]
+    },
     "/management/course-management": {
       "experimentalBypassFor": [
         {
@@ -3229,6 +3301,30 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/privacy-policy",
       "dataRoute": "/privacy-policy.rsc",
+      "allowHeader": [
+        "host",
+        "x-matched-path",
+        "x-prerender-revalidate",
+        "x-prerender-revalidate-if-generated",
+        "x-next-revalidated-tags",
+        "x-next-revalidate-tag-token"
+      ]
+    },
+    "/qec/course-academic-records": {
+      "experimentalBypassFor": [
+        {
+          "type": "header",
+          "key": "next-action"
+        },
+        {
+          "type": "header",
+          "key": "content-type",
+          "value": "multipart/form-data;.*"
+        }
+      ],
+      "initialRevalidateSeconds": false,
+      "srcRoute": "/qec/course-academic-records",
+      "dataRoute": "/qec/course-academic-records.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -3992,6 +4088,30 @@
         "x-next-revalidate-tag-token"
       ]
     },
+    "/teacher/course-academic-records": {
+      "experimentalBypassFor": [
+        {
+          "type": "header",
+          "key": "next-action"
+        },
+        {
+          "type": "header",
+          "key": "content-type",
+          "value": "multipart/form-data;.*"
+        }
+      ],
+      "initialRevalidateSeconds": false,
+      "srcRoute": "/teacher/course-academic-records",
+      "dataRoute": "/teacher/course-academic-records.rsc",
+      "allowHeader": [
+        "host",
+        "x-matched-path",
+        "x-prerender-revalidate",
+        "x-prerender-revalidate-if-generated",
+        "x-next-revalidated-tags",
+        "x-next-revalidate-tag-token"
+      ]
+    },
     "/teacher/course-planner": {
       "experimentalBypassFor": [
         {
@@ -4428,8 +4548,8 @@
   "dynamicRoutes": {},
   "notFoundRoutes": [],
   "preview": {
-    "previewModeId": "728b11760768e1ef5a7b904c2b71cccb",
-    "previewModeSigningKey": "7aefd32f7823a836b8b02d7fde18602b060bb17842d5370ea52d076ef077dc9b",
-    "previewModeEncryptionKey": "d7360cd1331647ee8b41ab5f0f79af291b2e59585a498cbc245b333313106e5e"
+    "previewModeId": "12a727057ad3363483a12b9a7a91613f",
+    "previewModeSigningKey": "ed7b7f157a1d39829d0b9caabc5296e32dd13a17f8e4b21673b46de5e870e67e",
+    "previewModeEncryptionKey": "c3327921a8f6e83214d22d0f0dd5aee1c1632bada27ee119d0c52d0aca6a2720"
   }
 }

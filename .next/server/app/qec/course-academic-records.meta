@@ -1,0 +1,16 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/qec/layout,_N_T_/qec/course-academic-records/layout,_N_T_/qec/course-academic-records/page,_N_T_/qec/course-academic-records"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/qec/course-academic-records/__PAGE__",
+    "/qec/course-academic-records",
+    "/qec",
+    "/_index",
+    "/_head"
+  ]
+}

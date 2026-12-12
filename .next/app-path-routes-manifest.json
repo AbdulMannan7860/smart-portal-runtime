@@ -148,6 +148,7 @@
   "/api/chat/read/route": "/api/chat/read",
   "/api/chat/unread-count/route": "/api/chat/unread-count",
   "/api/class-cancellations/route": "/api/class-cancellations",
+  "/api/course-academic-record/route": "/api/course-academic-record",
   "/api/course-allocation-review/route": "/api/course-allocation-review",
   "/api/course-planner/route": "/api/course-planner",
   "/api/course/create-course/route": "/api/course/create-course",

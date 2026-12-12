@@ -1,5 +1,5 @@
 var R=require("../../../chunks/[turbopack]_runtime.js")("server/app/api/admit-cards/route.js")
-R.c("server/chunks/src_app_lib_0yryhv5._.js")
+R.c("server/chunks/src_app_lib_203fr_z._.js")
 R.c("server/chunks/src_app_lib_0ec_s3n._.js")
 R.c("server/chunks/node_modules_1jhqtcu._.js")
 R.c("server/chunks/node_modules_next_dist_esm_build_templates_app-route_1v88o1v.js")

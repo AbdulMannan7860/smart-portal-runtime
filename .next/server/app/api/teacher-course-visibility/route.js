@@ -1,5 +1,5 @@
 var R=require("../../../chunks/[turbopack]_runtime.js")("server/app/api/teacher-course-visibility/route.js")
-R.c("server/chunks/[root-of-the-server]__1fwj0uv._.js")
+R.c("server/chunks/[root-of-the-server]__07wybjd._.js")
 R.c("server/chunks/_1rfsoxw._.js")
 R.c("server/chunks/node_modules_next_dist_esm_build_templates_app-route_1p9es32.js")
 R.c("server/chunks/[root-of-the-server]__1y_g68p._.js")

@@ -1,6 +1,6 @@
 {
   "name": "smart-portal",
-  "version": "0.1.0-staging.184",
+  "version": "0.1.0-staging.185",
   "private": true,
   "scripts": {
     "dev": "next dev",

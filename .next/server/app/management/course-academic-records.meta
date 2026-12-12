@@ -1,0 +1,16 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/management/layout,_N_T_/management/course-academic-records/layout,_N_T_/management/course-academic-records/page,_N_T_/management/course-academic-records"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/management/course-academic-records/__PAGE__",
+    "/management/course-academic-records",
+    "/management",
+    "/_index",
+    "/_head"
+  ]
+}

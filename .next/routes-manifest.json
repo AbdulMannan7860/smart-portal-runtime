@@ -1069,6 +1069,12 @@
       "namedRegex": "^/api/course/update\\-course(?:/)?$"
     },
     {
+      "page": "/api/course-academic-record",
+      "regex": "^/api/course\\-academic\\-record(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/course\\-academic\\-record(?:/)?$"
+    },
+    {
       "page": "/api/course-allocation-review",
       "regex": "^/api/course\\-allocation\\-review(?:/)?$",
       "routeKeys": {},

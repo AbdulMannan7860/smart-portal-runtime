@@ -5,7 +5,7 @@ R.c("server/chunks/src_app_lib_0usdv_j._.js")
 R.c("server/chunks/node_modules_next_08s853w._.js")
 R.c("server/chunks/[root-of-the-server]__1y_g68p._.js")
 R.c("server/chunks/node_modules_1jhqtcu._.js")
-R.c("server/chunks/[root-of-the-server]__0eqto7j._.js")
+R.c("server/chunks/[root-of-the-server]__1dx4zo4._.js")
 R.c("server/chunks/_next-internal_server_app_api_lecture_teacher-lectures_route_actions_1hydt-f.js")
 R.m(637681)
 module.exports=R.m(637681).exports

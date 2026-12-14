@@ -1,5 +1,5 @@
 var R=require("../../../../../chunks/[turbopack]_runtime.js")("server/app/api/examination-papers/case-study/[...filePath]/route.js")
-R.c("server/chunks/[root-of-the-server]__1fp6frh._.js")
+R.c("server/chunks/[root-of-the-server]__1ysvsrn._.js")
 R.c("server/chunks/node_modules_1jhqtcu._.js")
 R.c("server/chunks/node_modules_@opentelemetry_api_build_esm_index_1jp9ij0.js")
 R.c("server/chunks/node_modules_next_05zc8vy._.js")

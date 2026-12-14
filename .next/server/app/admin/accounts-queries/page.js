@@ -11,5 +11,5 @@ R.c("server/chunks/ssr/node_modules_next_dist_client_components_builtin_forbidde
 R.c("server/chunks/ssr/node_modules_next_dist_client_components_builtin_unauthorized_0l_sp0x.js")
 R.c("server/chunks/ssr/src_app_global-error_0imf2kw.js")
 R.c("server/chunks/ssr/_next-internal_server_app_admin_accounts-queries_page_actions_1ztq03v.js")
-R.m(38650)
-module.exports=R.m(38650).exports
+R.m(94045)
+module.exports=R.m(94045).exports

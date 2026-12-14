@@ -698,6 +698,54 @@
         "x-next-revalidate-tag-token"
       ]
     },
+    "/admin/crf-submissions": {
+      "experimentalBypassFor": [
+        {
+          "type": "header",
+          "key": "next-action"
+        },
+        {
+          "type": "header",
+          "key": "content-type",
+          "value": "multipart/form-data;.*"
+        }
+      ],
+      "initialRevalidateSeconds": false,
+      "srcRoute": "/admin/crf-submissions",
+      "dataRoute": "/admin/crf-submissions.rsc",
+      "allowHeader": [
+        "host",
+        "x-matched-path",
+        "x-prerender-revalidate",
+        "x-prerender-revalidate-if-generated",
+        "x-next-revalidated-tags",
+        "x-next-revalidate-tag-token"
+      ]
+    },
+    "/admin/curriculum-themes": {
+      "experimentalBypassFor": [
+        {
+          "type": "header",
+          "key": "next-action"
+        },
+        {
+          "type": "header",
+          "key": "content-type",
+          "value": "multipart/form-data;.*"
+        }
+      ],
+      "initialRevalidateSeconds": false,
+      "srcRoute": "/admin/curriculum-themes",
+      "dataRoute": "/admin/curriculum-themes.rsc",
+      "allowHeader": [
+        "host",
+        "x-matched-path",
+        "x-prerender-revalidate",
+        "x-prerender-revalidate-if-generated",
+        "x-next-revalidated-tags",
+        "x-next-revalidate-tag-token"
+      ]
+    },
     "/admin/dashboard": {
       "experimentalBypassFor": [
         {
@@ -1082,6 +1130,30 @@
         "x-next-revalidate-tag-token"
       ]
     },
+    "/admin/program-hierarchy": {
+      "experimentalBypassFor": [
+        {
+          "type": "header",
+          "key": "next-action"
+        },
+        {
+          "type": "header",
+          "key": "content-type",
+          "value": "multipart/form-data;.*"
+        }
+      ],
+      "initialRevalidateSeconds": false,
+      "srcRoute": "/admin/program-hierarchy",
+      "dataRoute": "/admin/program-hierarchy.rsc",
+      "allowHeader": [
+        "host",
+        "x-matched-path",
+        "x-prerender-revalidate",
+        "x-prerender-revalidate-if-generated",
+        "x-next-revalidated-tags",
+        "x-next-revalidate-tag-token"
+      ]
+    },
     "/admin/public-it-queries": {
       "experimentalBypassFor": [
         {
@@ -1385,6 +1457,30 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/semester-management",
       "dataRoute": "/admin/semester-management.rsc",
+      "allowHeader": [
+        "host",
+        "x-matched-path",
+        "x-prerender-revalidate",
+        "x-prerender-revalidate-if-generated",
+        "x-next-revalidated-tags",
+        "x-next-revalidate-tag-token"
+      ]
+    },
+    "/admin/specialization-approvals": {
+      "experimentalBypassFor": [
+        {
+          "type": "header",
+          "key": "next-action"
+        },
+        {
+          "type": "header",
+          "key": "content-type",
+          "value": "multipart/form-data;.*"
+        }
+      ],
+      "initialRevalidateSeconds": false,
+      "srcRoute": "/admin/specialization-approvals",
+      "dataRoute": "/admin/specialization-approvals.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -1999,6 +2095,54 @@
         "x-next-revalidate-tag-token"
       ]
     },
+    "/examination/crf-submissions": {
+      "experimentalBypassFor": [
+        {
+          "type": "header",
+          "key": "next-action"
+        },
+        {
+          "type": "header",
+          "key": "content-type",
+          "value": "multipart/form-data;.*"
+        }
+      ],
+      "initialRevalidateSeconds": false,
+      "srcRoute": "/examination/crf-submissions",
+      "dataRoute": "/examination/crf-submissions.rsc",
+      "allowHeader": [
+        "host",
+        "x-matched-path",
+        "x-prerender-revalidate",
+        "x-prerender-revalidate-if-generated",
+        "x-next-revalidated-tags",
+        "x-next-revalidate-tag-token"
+      ]
+    },
+    "/examination/curriculum-themes": {
+      "experimentalBypassFor": [
+        {
+          "type": "header",
+          "key": "next-action"
+        },
+        {
+          "type": "header",
+          "key": "content-type",
+          "value": "multipart/form-data;.*"
+        }
+      ],
+      "initialRevalidateSeconds": false,
+      "srcRoute": "/examination/curriculum-themes",
+      "dataRoute": "/examination/curriculum-themes.rsc",
+      "allowHeader": [
+        "host",
+        "x-matched-path",
+        "x-prerender-revalidate",
+        "x-prerender-revalidate-if-generated",
+        "x-next-revalidated-tags",
+        "x-next-revalidate-tag-token"
+      ]
+    },
     "/examination/dashboard": {
       "experimentalBypassFor": [
         {
@@ -2158,6 +2302,30 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/examination/papers",
       "dataRoute": "/examination/papers.rsc",
+      "allowHeader": [
+        "host",
+        "x-matched-path",
+        "x-prerender-revalidate",
+        "x-prerender-revalidate-if-generated",
+        "x-next-revalidated-tags",
+        "x-next-revalidate-tag-token"
+      ]
+    },
+    "/examination/program-hierarchy": {
+      "experimentalBypassFor": [
+        {
+          "type": "header",
+          "key": "next-action"
+        },
+        {
+          "type": "header",
+          "key": "content-type",
+          "value": "multipart/form-data;.*"
+        }
+      ],
+      "initialRevalidateSeconds": false,
+      "srcRoute": "/examination/program-hierarchy",
+      "dataRoute": "/examination/program-hierarchy.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -2969,6 +3137,54 @@
         "x-next-revalidate-tag-token"
       ]
     },
+    "/management/crf-submissions": {
+      "experimentalBypassFor": [
+        {
+          "type": "header",
+          "key": "next-action"
+        },
+        {
+          "type": "header",
+          "key": "content-type",
+          "value": "multipart/form-data;.*"
+        }
+      ],
+      "initialRevalidateSeconds": false,
+      "srcRoute": "/management/crf-submissions",
+      "dataRoute": "/management/crf-submissions.rsc",
+      "allowHeader": [
+        "host",
+        "x-matched-path",
+        "x-prerender-revalidate",
+        "x-prerender-revalidate-if-generated",
+        "x-next-revalidated-tags",
+        "x-next-revalidate-tag-token"
+      ]
+    },
+    "/management/curriculum-themes": {
+      "experimentalBypassFor": [
+        {
+          "type": "header",
+          "key": "next-action"
+        },
+        {
+          "type": "header",
+          "key": "content-type",
+          "value": "multipart/form-data;.*"
+        }
+      ],
+      "initialRevalidateSeconds": false,
+      "srcRoute": "/management/curriculum-themes",
+      "dataRoute": "/management/curriculum-themes.rsc",
+      "allowHeader": [
+        "host",
+        "x-matched-path",
+        "x-prerender-revalidate",
+        "x-prerender-revalidate-if-generated",
+        "x-next-revalidated-tags",
+        "x-next-revalidate-tag-token"
+      ]
+    },
     "/management/dashboard": {
       "experimentalBypassFor": [
         {
@@ -3137,6 +3353,30 @@
         "x-next-revalidate-tag-token"
       ]
     },
+    "/management/program-hierarchy": {
+      "experimentalBypassFor": [
+        {
+          "type": "header",
+          "key": "next-action"
+        },
+        {
+          "type": "header",
+          "key": "content-type",
+          "value": "multipart/form-data;.*"
+        }
+      ],
+      "initialRevalidateSeconds": false,
+      "srcRoute": "/management/program-hierarchy",
+      "dataRoute": "/management/program-hierarchy.rsc",
+      "allowHeader": [
+        "host",
+        "x-matched-path",
+        "x-prerender-revalidate",
+        "x-prerender-revalidate-if-generated",
+        "x-next-revalidated-tags",
+        "x-next-revalidate-tag-token"
+      ]
+    },
     "/management/query-management": {
       "experimentalBypassFor": [
         {
@@ -3200,6 +3440,30 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/management/semester-management",
       "dataRoute": "/management/semester-management.rsc",
+      "allowHeader": [
+        "host",
+        "x-matched-path",
+        "x-prerender-revalidate",
+        "x-prerender-revalidate-if-generated",
+        "x-next-revalidated-tags",
+        "x-next-revalidate-tag-token"
+      ]
+    },
+    "/management/specialization-approvals": {
+      "experimentalBypassFor": [
+        {
+          "type": "header",
+          "key": "next-action"
+        },
+        {
+          "type": "header",
+          "key": "content-type",
+          "value": "multipart/form-data;.*"
+        }
+      ],
+      "initialRevalidateSeconds": false,
+      "srcRoute": "/management/specialization-approvals",
+      "dataRoute": "/management/specialization-approvals.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -4548,8 +4812,8 @@
   "dynamicRoutes": {},
   "notFoundRoutes": [],
   "preview": {
-    "previewModeId": "12a727057ad3363483a12b9a7a91613f",
-    "previewModeSigningKey": "ed7b7f157a1d39829d0b9caabc5296e32dd13a17f8e4b21673b46de5e870e67e",
-    "previewModeEncryptionKey": "c3327921a8f6e83214d22d0f0dd5aee1c1632bada27ee119d0c52d0aca6a2720"
+    "previewModeId": "b0bb1e799b49501ef7f7dd0c825d9068",
+    "previewModeSigningKey": "60ec1af534d7bbb6b7f9329cdd5a0d96ac3d2277be1aeb62dc02688fc21e4e4e",
+    "previewModeEncryptionKey": "494c8215b62b83d3ac3cd4aa2939fc56e5df49d30a9738ba1979bd9a9a118f64"
   }
 }

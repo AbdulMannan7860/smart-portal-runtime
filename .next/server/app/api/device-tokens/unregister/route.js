@@ -1,5 +1,5 @@
 var R=require("../../../../chunks/[turbopack]_runtime.js")("server/app/api/device-tokens/unregister/route.js")
-R.c("server/chunks/[root-of-the-server]__0x0_qov._.js")
+R.c("server/chunks/[root-of-the-server]__18-1uct._.js")
 R.c("server/chunks/_1rfsoxw._.js")
 R.c("server/chunks/node_modules_@opentelemetry_api_build_esm_index_1jp9ij0.js")
 R.c("server/chunks/node_modules_1jhqtcu._.js")

@@ -1,5 +1,5 @@
 var R=require("../../../../chunks/[turbopack]_runtime.js")("server/app/api/quiz/teacher-get-quizzes/route.js")
-R.c("server/chunks/[root-of-the-server]__02s7fr6._.js")
+R.c("server/chunks/[root-of-the-server]__1i6b4-m._.js")
 R.c("server/chunks/node_modules_1jhqtcu._.js")
 R.c("server/chunks/node_modules_@opentelemetry_api_build_esm_index_1jp9ij0.js")
 R.c("server/chunks/node_modules_next_08s853w._.js")
